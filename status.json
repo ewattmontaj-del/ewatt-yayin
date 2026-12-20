@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T10:53:29.214Z",
+  "updatedAt": "2026-12-20T18:38:56.117Z",
   "counters": [
     {
       "label": "AC PT-22E",
@@ -21,7 +21,7 @@
   "video": {
     "url": "https://raw.githubusercontent.com/ewattmontaj-del/ewatt-yayin/main/current.mp4",
     "md5": "",
-    "version": 14,
-    "size": 1280614
+    "version": 15,
+    "size": 13668210
   }
 }
