@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T00:39:14.327Z",
+  "updatedAt": "2026-12-20T00:40:04.053Z",
   "counters": [
     {
       "label": "DC Hızlı Şarj",
@@ -7,13 +7,13 @@
     },
     {
       "label": "AC Duvar Tipi",
-      "count": 489
+      "count": 500
     }
   ],
   "showTotal": true,
   "autoTotal": true,
   "totalLabel": "Toplam",
-  "total": 989,
+  "total": 1000,
   "video": {
     "url": "https://raw.githubusercontent.com/ewattmontaj-del/ewatt-yayin/main/current.mp4",
     "md5": "",
