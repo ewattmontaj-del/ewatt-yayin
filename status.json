@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T01:06:22.544Z",
+  "updatedAt": "2026-12-20T01:08:43.877Z",
   "counters": [
     {
       "label": "DC Hızlı Şarj",
@@ -8,12 +8,16 @@
     {
       "label": "AC Duvar Tipi",
       "count": 500
+    },
+    {
+      "label": "PT-22E",
+      "count": 300
     }
   ],
   "showTotal": true,
   "autoTotal": true,
   "totalLabel": "Toplam",
-  "total": 1000,
+  "total": 1300,
   "video": {
     "url": "",
     "md5": "",
