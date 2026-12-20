@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T01:17:52.857Z",
+  "updatedAt": "2026-12-20T01:37:42.491Z",
   "counters": [
     {
       "label": "DC Hızlı Şarj",
@@ -17,7 +17,7 @@
   "video": {
     "url": "",
     "md5": "",
-    "version": 10,
+    "version": 11,
     "size": 0
   }
 }
