@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T00:43:47.828Z",
+  "updatedAt": "2026-12-20T00:49:28.381Z",
   "counters": [
     {
       "label": "DC Hızlı Şarj",
@@ -15,9 +15,9 @@
   "totalLabel": "Toplam",
   "total": 1000,
   "video": {
-    "url": "https://raw.githubusercontent.com/ewattmontaj-del/ewatt-yayin/main/current.mp4",
+    "url": "",
     "md5": "",
-    "version": 5,
-    "size": 865433
+    "version": 6,
+    "size": 0
   }
 }
