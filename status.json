@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-23T11:44:46.040Z",
+  "updatedAt": "2026-12-23T18:04:47.691Z",
   "counters": [
     {
       "label": "AC PT-22E",
-      "count": 600
+      "count": 342
     },
     {
       "label": "AC PT-7.4E",
-      "count": 400
+      "count": 196
     },
     {
       "label": "AC PT-3.5E",
-      "count": 250
+      "count": 283
     },
     {
       "label": "AC WB-22E",
-      "count": 150
+      "count": 197
     }
   ],
   "showTotal": true,
   "autoTotal": true,
   "totalLabel": "Toplam",
-  "total": 1400,
+  "total": 1018,
   "video": {
     "url": "https://raw.githubusercontent.com/ewattmontaj-del/ewatt-yayin/main/current.mp4",
     "md5": "",
